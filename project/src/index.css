@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Eye-comfort theme (warm paper, low blue light) ---------- */
+html.comfort { color-scheme: light; background: #f3ecda; }
+html.comfort body { background: #f3ecda; color: #3d3a2f; }
+html.comfort ::selection { background: #e6d9b0; color: #3d3a2f; }
+
+/* neutral surfaces -> warm paper */
+html.comfort .bg-white,
+html.comfort .bg-slate-50,
+html.comfort .bg-slate-100 { background-color: #faf6ea; }
+html.comfort .bg-slate-50\/70,
+html.comfort .bg-slate-50\/80,
+html.comfort .bg-slate-100\/80 { background-color: rgb(243 236 218 / 0.8); }
+html.comfort .bg-white\/60,
+html.comfort .bg-white\/70 { background-color: rgb(250 246 234 / 0.7); }
+
+/* text -> warm ink instead of cold slate / black */
+html.comfort .text-slate-900,
+html.comfort .text-slate-800,
+html.comfort .text-slate-700 { color: #3d3a2f; }
+html.comfort .text-slate-600,
+html.comfort .text-slate-500 { color: #6b6553; }
+
+/* hairlines and hovers -> warm brown tint */
+html.comfort .border-black\/5  { border-color: rgb(92 77 44 / 0.10); }
+html.comfort .border-black\/10 { border-color: rgb(92 77 44 / 0.16); }
+html.comfort .border-black\/15 { border-color: rgb(92 77 44 / 0.22); }
+html.comfort .hover\:bg-black\/5:hover { background-color: rgb(92 77 44 / 0.08); }
+html.comfort .bg-black\/5  { background-color: rgb(92 77 44 / 0.07); }
+html.comfort .bg-black\/10 { background-color: rgb(92 77 44 / 0.12); }
+html.comfort .shadow-2xl, html.comfort .shadow-xl, html.comfort .shadow-lg {
+  --tw-shadow-color: rgb(92 77 44 / 0.18);
+}
+html.comfort input, html.comfort select, html.comfort textarea { color: #3d3a2f; }
+html.comfort ::placeholder { color: #8a826a; opacity: 1; }
+
+/* ---------- Dropdowns / native form popups follow the theme ---------- */
+html.dark { color-scheme: dark; }
+html.dark select,
+html.dark select option,
+html.dark select optgroup { background-color: #0f172a; color: #e2e8f0; }
+html.dark select option:checked,
+html.dark select option:hover { background-color: #3f55e6; color: #ffffff; }
+html.dark select option:disabled { color: #64748b; }
+
+html.comfort select,
+html.comfort select option,
+html.comfort select optgroup { background-color: #faf6ea; color: #3d3a2f; }
+html.comfort select option:checked,
+html.comfort select option:hover { background-color: #e6d9b0; color: #3d3a2f; }
